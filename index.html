@@ -260,12 +260,12 @@ h1,h2,h3,p{margin:0}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 7.5A1.5 1.5 0 015.5 6h4l1.8 2.2h7.2A1.5 1.5 0 0120 9.7v7.8A1.5 1.5 0 0118.5 19h-13A1.5 1.5 0 014 17.5z"/></svg>
           </span><span>资料中心</span>
         </button>
-        <button onclick="gate('我的名片')">
+        <button onclick="gate('我的名片','s-card')">
           <span class="ic5" style="background:linear-gradient(140deg,#F7C69A,#E17210)">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 11h5M7 14.5h8"/></svg>
           </span><span>我的名片</span>
         </button>
-        <button onclick="gate('我的积分')">
+        <button onclick="gate('我的积分','s-points')">
           <span class="ic5" style="background:linear-gradient(140deg,#AA5C22,#6B3410)">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-5"/></svg>
           </span><span>我的积分</span>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
       </div>
 
       <div class="wide2" style="grid-template-columns:1fr">
-        <div class="wcard" onclick="gate('我的名片')">
+        <div class="wcard" onclick="gate('我的名片','s-card')">
           <div>
             <div class="h-s">我的名片</div>
             <div class="small" style="margin-top:4px">公益 12 小时 · 荣誉 3 项</div>
@@ -1178,7 +1178,7 @@ h1,h2,h3,p{margin:0}
           <div class="avatar lg" style="width:60px;height:60px;font-size:22px;border-radius:20px">黄</div>
           <div style="flex:1">
             <div class="h-l" style="font-size:19px">黄予桐</div>
-            <div class="small" style="margin-top:4px"><span data-term>第 21 期</span> · 班委 · 积分 <b class="num" id="me-points">1,286</b></div>
+            <div class="small" style="margin-top:4px"><span data-term>第 21 期</span> · 班委 · 积分 <b class="num" id="me-points">1,286</b> · <span id="me-verify" style="color:var(--deep)">未认证</span></div>
           </div>
           <button class="chip" onclick="openSheet('sheet-term')">换期次</button>
         </div>
@@ -1192,9 +1192,9 @@ h1,h2,h3,p{margin:0}
         </div>
 
         <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px">
-          <div class="row" style="margin:0" onclick="gate('我的名片')"><div class="ic">卡</div><div class="tx"><div class="h-s">我的名片</div><div class="small">公益履历 · 荣誉 · 相册</div></div><span class="ar">›</span></div>
+          <div class="row" style="margin:0" onclick="gate('我的名片','s-card')"><div class="ic">卡</div><div class="tx"><div class="h-s">我的名片</div><div class="small">公益履历 · 荣誉 · 相册</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="go('s-propose')"><div class="ic">＋</div><div class="tx"><div class="h-s">发起活动</div><div class="small">立项 → 审批 → 发布</div></div><span class="ar">›</span></div>
-          <div class="row" style="margin:0" onclick="gate('审批中心')"><div class="ic">审</div><div class="tx"><div class="h-s">审批中心</div><div class="small">2 条待办</div></div><span class="ar">›</span></div>
+          <div class="row" style="margin:0" onclick="gate('审批中心','s-approvals')"><div class="ic">审</div><div class="tx"><div class="h-s">审批中心</div><div class="small">2 条待办</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="go('s-docs')"><div class="ic">资</div><div class="tx"><div class="h-s">资料中心</div><div class="small">收藏 12 · 上传 3</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="go('s-msg')"><div class="ic">信</div><div class="tx"><div class="h-s">消息</div><div class="small">2 条未读</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="toast('设置')"><div class="ic">设</div><div class="tx"><div class="h-s">设置</div><div class="small">隐私 · 通知 · 关于</div></div><span class="ar">›</span></div>
@@ -1458,9 +1458,9 @@ h1,h2,h3,p{margin:0}
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#AA5C22" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></svg>
         </div>
         <h3 class="h-m" style="margin-top:12px">学员认证后可见</h3>
-        <div class="small" id="auth-sub" style="margin-top:6px">手机号 + 期次，30 秒完成，审核通过后即可查看</div>
+        <div class="small" id="auth-sub" style="margin-top:6px">演示版：点一下直接通过，不做真审核</div>
       </div>
-      <button class="btn primary" style="margin-top:16px" onclick="doAuth()">去认证</button>
+      <button class="btn primary" style="margin-top:16px" onclick="doAuth()">立即认证（直接通过）</button>
       <button class="btn ghost" style="margin-top:8px" onclick="closeSheets()">稍后再说</button>
     </div>
 
@@ -1734,7 +1734,7 @@ const DESC={
  's-community-detail':'活动详情给价格、时间地点、参与人、群聊入口；报名前就能扫码进群，不用等。'
 };
 
-let state={term:0,points:1286,joined:false,checked:false};
+let state={term:0,points:1286,joined:false,checked:false,verified:false};
 try{const s=JSON.parse(localStorage.getItem('qc-proto-v2')||'{}');state={...state,...s}}catch(e){}
 
 const $=(s,r=document)=>r.querySelector(s);
@@ -1772,13 +1772,19 @@ function toast(msg){
   clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1900);
 }
 let pendingAuth=null;
-function gate(what){
-  pendingAuth=what;
+function gate(what, target){
+  if(state.verified){ if(target) go(target); return; }
+  pendingAuth={what:what, target:target||null};
   const sub=$('#auth-sub');
-  if(sub) sub.textContent=(what||'这个页面')+' 仅认证学员可见 · 手机号 + 期次，30 秒完成';
+  if(sub) sub.textContent=(what||'这个页面')+' 仅认证学员可见 · 演示版点一下直接通过';
   openSheet('sheet-auth');
 }
-function doAuth(){ closeSheets(); toast('认证已提交，审核通过后可见'); }
+function doAuth(){
+  state.verified=true; save(); closeSheets(); paintVerify();
+  const t=pendingAuth && pendingAuth.target;
+  toast('认证通过 · 已解锁');
+  setTimeout(()=>{ if(t) go(t); }, 620);
+}
 function openSheet(id){$('#mask').classList.add('show');$('#'+id).classList.add('show')}
 function closeSheets(){$('#mask').classList.remove('show');$$('.sheet').forEach(s=>s.classList.remove('show'))}
 
@@ -1836,6 +1842,10 @@ function doCheckin(){
   $('#ck-total').textContent=state.points.toLocaleString();
   paintPoints();
   toast('签到成功 · +10 分已入账');
+}
+function paintVerify(){
+  const el=$('#me-verify');
+  if(el){ el.textContent = state.verified ? '已认证' : '未认证'; el.style.color = state.verified ? 'var(--ok)' : 'var(--deep)'; }
 }
 function paintPoints(){
   const p=state.points.toLocaleString();
@@ -2001,7 +2011,7 @@ document.addEventListener('keydown',e=>{
 })();
 
 /* init */
-renderTerm();renderCal();drawQR('#qr');drawQR('#qr2');drawQR('#qr3');drawQR('#qr4');drawQR('#qr5');buildIndex();paintPoints();renderBoard('total');
+paintVerify();renderTerm();renderCal();drawQR('#qr');drawQR('#qr2');drawQR('#qr3');drawQR('#qr4');drawQR('#qr5');buildIndex();paintPoints();renderBoard('total');
 $('#tabbar').style.display='flex';
 $$('#tabbar button').forEach(b=>b.classList.toggle('on',b.dataset.t!=='none'&&b.dataset.t==='home'));
 if(state.checked){$('#ck-btn').textContent='已签到';$('#ck-btn').disabled=true;$('#ck-done').style.display='block';$('#ck-count').textContent='46 / 60'}
