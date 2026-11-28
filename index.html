@@ -257,12 +257,12 @@ h1,h2,h3,p{margin:0}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 7.5A1.5 1.5 0 015.5 6h4l1.8 2.2h7.2A1.5 1.5 0 0120 9.7v7.8A1.5 1.5 0 0118.5 19h-13A1.5 1.5 0 014 17.5z"/></svg>
           </span><span>资料中心</span>
         </button>
-        <button onclick="go('s-card')">
+        <button onclick="gate('我的名片')">
           <span class="ic5" style="background:linear-gradient(140deg,#F7C69A,#E17210)">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 11h5M7 14.5h8"/></svg>
           </span><span>我的名片</span>
         </button>
-        <button onclick="go('s-points')">
+        <button onclick="gate('我的积分')">
           <span class="ic5" style="background:linear-gradient(140deg,#AA5C22,#6B3410)">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 19V11M12 19V5M19 19v-5"/></svg>
           </span><span>我的积分</span>
@@ -272,27 +272,18 @@ h1,h2,h3,p{margin:0}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3.8" y="5.5" width="16.4" height="14.5" rx="2"/><path d="M3.8 10h16.4M8 3.6v3M16 3.6v3"/></svg>
           </span><span>活动日历</span>
         </button>
-        <button onclick="go('s-propose')">
-          <span class="ic5" style="background:linear-gradient(140deg,#4A3626,#1A1209)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><path d="M12 6v12M6 12h12"/></svg>
-          </span><span>发起立项</span>
-        </button>
       </div>
 
-      <div class="wide2">
-        <div class="wcard" onclick="go('s-card')">
+      <div class="wide2" style="grid-template-columns:1fr">
+        <div class="wcard" onclick="gate('我的名片')">
           <div>
             <div class="h-s">我的名片</div>
-            <div class="small" style="margin-top:4px">去完善供需</div>
+            <div class="small" style="margin-top:4px">公益 12 小时 · 荣誉 3 项</div>
           </div>
-          <div class="wart"><span>黄</span></div>
-        </div>
-        <div class="wcard" onclick="go('s-approvals')">
-          <div>
-            <div class="h-s">立项审批</div>
-            <div class="small" style="margin-top:4px">2 条待你处理</div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="wart"><span>黄</span></div>
+            <span style="color:#C9B6A4;font-size:15px">›</span>
           </div>
-          <div class="wart alt"><span>审</span></div>
         </div>
       </div>
 
@@ -354,7 +345,7 @@ h1,h2,h3,p{margin:0}
 
       <div class="sect"><h2>新闻</h2><button class="more" onclick="go('s-news')">全部 ›</button></div>
       <div class="newslist">
-        <div class="ni" onclick="go('s-news-detail')"><span class="pill ok">已发生</span><div><div class="h-s">第 21 期开营：14 天，11 个跑通第一单</div><div class="small">课程动态 · 1,204 阅读</div></div></div>
+        <div class="ni" onclick="go('s-news-detail')"><span class="pill ok">已发生</span><div><div class="h-s">「向上生长」脊柱侧弯公益展在深圳少年宫开幕</div><div class="small">公益动态 · 312 人完成筛查</div></div></div>
         <div class="ni" onclick="go('s-news-detail')"><span class="pill warn"><span class="dot"></span>进行中</span><div><div class="h-s">产品验证工作坊正在进行</div><div class="small">活动纪实 · 82 人签到</div></div></div>
         <div class="ni" onclick="go('s-news-detail')"><span class="pill">预告</span><div><div class="h-s">第 22 期成长营 12/20 开营</div><div class="small">课程动态 · 可预约</div></div></div>
       </div>
@@ -1091,16 +1082,11 @@ h1,h2,h3,p{margin:0}
           </div>
 
           <div class="sec">
-            <div class="sec-head"><h2 class="h-m">供需</h2><span class="small">名片的核心</span></div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-              <div class="card-flat" style="padding:12px">
-                <div class="eyebrow" style="color:var(--deep)">我需要</div>
-                <div class="small" style="margin-top:7px;color:var(--ink-2)">连锁餐饮客户<br>空间施工方<br>短视频拍摄</div>
-              </div>
-              <div class="card-flat" style="padding:12px;background:#FBEEE0;border-color:#EFD3B6">
-                <div class="eyebrow" style="color:var(--deep)">我能给</div>
-                <div class="small" style="margin-top:7px;color:var(--ink-2)">品牌视觉全案<br>菜单与空间物料<br>10 家餐饮案例</div>
-              </div>
+            <div class="sec-head"><h2 class="h-m">公益履历</h2><span class="small">累计 12 小时</span></div>
+            <div class="card-flat" style="padding:4px 12px">
+              <div class="kv"><span class="k">脊柱侧弯公益筛查 · 志愿</span><span class="v num">6 h</span></div>
+              <div class="kv"><span class="k">濠江公益徒步 · 领队</span><span class="v num">4 h</span></div>
+              <div class="kv"><span class="k">日行一善 · 社区场</span><span class="v num">2 h</span></div>
             </div>
           </div>
 
@@ -1158,13 +1144,15 @@ h1,h2,h3,p{margin:0}
             <div class="kv"><span class="k">企业 / 职务</span><span class="v">知微供应链 · CEO</span></div>
             <div class="kv"><span class="k">行业</span><span class="v">食品供应链 · 预制菜</span></div>
             <div class="kv"><span class="k">荣誉</span><span class="v">年度贡献奖 · 第 20 期</span></div>
-            <div class="kv"><span class="k">联系方式</span><span class="v" style="color:var(--deep)">申请后可查看</span></div>
+            <div class="kv"><span class="k">公益时长</span><span class="v num">46 小时 · 年度公益之星</span></div>
+            <div class="kv"><span class="k">联系方式</span><span class="v" style="color:var(--deep)">认证学员可查看</span></div>
           </div>
           <div class="sec">
-            <div class="sec-head"><h2 class="h-m">供需</h2></div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-              <div class="card-flat" style="padding:12px"><div class="eyebrow" style="color:var(--deep)">我需要</div><div class="small" style="margin-top:7px;color:var(--ink-2)">连锁餐饮渠道<br>冷链仓配</div></div>
-              <div class="card-flat" style="padding:12px;background:#FBEEE0;border-color:#EFD3B6"><div class="eyebrow" style="color:var(--deep)">我能给</div><div class="small" style="margin-top:7px;color:var(--ink-2)">预制菜工厂产能<br>深圳 30 家门店资源</div></div>
+            <div class="sec-head"><h2 class="h-m">公益履历</h2><span class="small">累计 46 小时</span></div>
+            <div class="card-flat" style="padding:4px 12px">
+              <div class="kv"><span class="k">脊柱侧弯公益筛查 · 发起</span><span class="v num">18 h</span></div>
+              <div class="kv"><span class="k">供应链开放日 · 主讲</span><span class="v num">12 h</span></div>
+              <div class="kv"><span class="k">日行一善 · 结对帮扶</span><span class="v num">16 h</span></div>
             </div>
           </div>
           <div class="sec">
@@ -1195,14 +1183,15 @@ h1,h2,h3,p{margin:0}
         <div class="card" style="padding:14px;margin-top:16px;display:flex;justify-content:space-between;text-align:center">
           <div style="flex:1" onclick="go('s-points')"><div class="h-m num">1,286</div><div class="small">积分</div></div>
           <div style="width:1px;background:var(--line)"></div>
-          <div style="flex:1" onclick="go('s-events')"><div class="h-m num">21</div><div class="small">参与</div></div>
+          <div style="flex:1" onclick="go('s-events')"><div class="h-m num">26</div><div class="small">参与</div></div>
           <div style="width:1px;background:var(--line)"></div>
           <div style="flex:1" onclick="go('s-propose')"><div class="h-m num">3</div><div class="small">我发起</div></div>
         </div>
 
         <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px">
-          <div class="row" style="margin:0" onclick="go('s-card')"><div class="ic">卡</div><div class="tx"><div class="h-s">我的名片</div><div class="small">供需 · 荣誉 · 相册</div></div><span class="ar">›</span></div>
-          <div class="row" style="margin:0" onclick="go('s-approvals')"><div class="ic">审</div><div class="tx"><div class="h-s">审批中心</div><div class="small">2 条待办</div></div><span class="ar">›</span></div>
+          <div class="row" style="margin:0" onclick="gate('我的名片')"><div class="ic">卡</div><div class="tx"><div class="h-s">我的名片</div><div class="small">公益履历 · 荣誉 · 相册</div></div><span class="ar">›</span></div>
+          <div class="row" style="margin:0" onclick="go('s-propose')"><div class="ic">＋</div><div class="tx"><div class="h-s">发起活动</div><div class="small">立项 → 审批 → 发布</div></div><span class="ar">›</span></div>
+          <div class="row" style="margin:0" onclick="gate('审批中心')"><div class="ic">审</div><div class="tx"><div class="h-s">审批中心</div><div class="small">2 条待办</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="go('s-docs')"><div class="ic">资</div><div class="tx"><div class="h-s">资料中心</div><div class="small">收藏 12 · 上传 3</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="go('s-msg')"><div class="ic">信</div><div class="tx"><div class="h-s">消息</div><div class="small">2 条未读</div></div><span class="ar">›</span></div>
           <div class="row" style="margin:0" onclick="toast('设置')"><div class="ic">设</div><div class="tx"><div class="h-s">设置</div><div class="small">隐私 · 通知 · 关于</div></div><span class="ar">›</span></div>
@@ -1356,7 +1345,6 @@ h1,h2,h3,p{margin:0}
           </div>
         </div>
       </div>
-      <button class="fab" onclick="go('s-propose')">＋ 发布</button>
     </section>
 
     <section class="screen" id="s-community-detail" data-tab="community">
@@ -1460,6 +1448,19 @@ h1,h2,h3,p{margin:0}
       <div class="small" style="margin-top:8px">团子号可替换成你们的真实客服号，我改一处就行。</div>
     </div>
 
+    <div class="sheet" id="sheet-auth">
+      <div class="handle"></div>
+      <div style="text-align:center;padding:4px 0 2px">
+        <div style="width:54px;height:54px;border-radius:50%;background:#FBEEE0;display:grid;place-items:center;margin:0 auto">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#AA5C22" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></svg>
+        </div>
+        <h3 class="h-m" style="margin-top:12px">学员认证后可见</h3>
+        <div class="small" id="auth-sub" style="margin-top:6px">手机号 + 期次，30 秒完成，审核通过后即可查看</div>
+      </div>
+      <button class="btn primary" style="margin-top:16px" onclick="doAuth()">去认证</button>
+      <button class="btn ghost" style="margin-top:8px" onclick="closeSheets()">稍后再说</button>
+    </div>
+
     <div class="toast" id="toast"></div>
 
     <!-- ============ tabbar ============ -->
@@ -1561,7 +1562,7 @@ h1,h2,h3,p{margin:0}
 .aw2 b{font-size:11.5px;font-weight:600}
 .aw2 i{font-style:normal;font-size:10px;color:var(--muted)}
 .aw2.wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
-.kefu{position:absolute;right:14px;bottom:86px;z-index:45;display:flex;flex-direction:column;align-items:center;gap:1px;width:50px;height:50px;border-radius:50%;border:0;background:linear-gradient(140deg,#EC8420,#B23400);color:#fff;font-family:inherit;font-size:9.5px;box-shadow:0 10px 22px -12px rgba(180,60,0,.95);cursor:pointer;padding-top:8px}
+.kefu{position:absolute;right:12px;bottom:72px;z-index:45;display:flex;flex-direction:column;align-items:center;gap:1px;width:46px;height:46px;border-radius:50%;border:0;background:linear-gradient(140deg,#EC8420,#B23400);color:#fff;font-family:inherit;font-size:9px;box-shadow:0 10px 22px -12px rgba(180,60,0,.95);cursor:pointer;padding-top:8px}
 .kefu svg{width:18px;height:18px}
 .cfilters{display:flex;gap:6px;overflow-x:auto;padding:8px 0 10px;scrollbar-width:none}
 .cfilters::-webkit-scrollbar{display:none}
@@ -1632,7 +1633,7 @@ h1,h2,h3,p{margin:0}
 .hot{font-size:9.5px;font-weight:700;color:#fff;background:linear-gradient(135deg,#EC8420,#C05F16);padding:2px 6px;border-radius:5px;letter-spacing:.04em}
 .hot-tx{font-size:11.5px;color:#8A5326;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hot-ar{color:#B98A64;font-size:14px}
-.quick5{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:16px 6px 14px;background:var(--paper)}
+.quick5{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:16px 6px 14px;background:var(--paper)}
 .quick5 button{background:none;border:0;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;padding:0}
 .quick5 span:last-child{font-size:10.5px;color:var(--ink-2);letter-spacing:-.01em}
 .ic5{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;box-shadow:0 8px 16px -12px rgba(180,60,0,.9)}
@@ -1641,7 +1642,7 @@ h1,h2,h3,p{margin:0}
 .wcard{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer}
 .wart{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#FFE0C4,#F5C69B);display:grid;place-items:center;font-size:13px;font-weight:700;color:#8A4A16;flex:0 0 auto}
 .wart.alt{background:linear-gradient(135deg,#E9E1DA,#C9B6A4);color:#4A362A}
-.sect{display:flex;align-items:center;justify-content:space-between;padding:20px 16px 10px}
+.sect{display:flex;align-items:center;justify-content:space-between;padding:20px 60px 10px 16px}
 .sect h2{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:7px}
 .sect h2::before{content:"";width:3px;height:13px;border-radius:2px;background:linear-gradient(180deg,#EC8420,#8F4A1A)}
 .sect h2 .thin{font-weight:500;color:var(--muted);font-size:12px}
@@ -1704,7 +1705,7 @@ const GROUPS=[
 const ORDER=GROUPS.flatMap(g=>g.items.map(i=>i[0]));
 const LABELS=Object.fromEntries(GROUPS.flatMap(g=>g.items));
 const DESC={
- 's-home':'21 期 · 1,000+ 学员 · 三城 · 导师 300+。品牌条 → 实拍轮播 → 数据条 → 热话 → 五宫格 → 双卡 → 四类 → 团队 → 榜单 → 活动 → 新闻。',
+ 's-home':'21 期 · 1,000+ 学员 · 三城 · 导师 300+。品牌条 → 实拍轮播 → 数据条 → 热话 → 四宫格 → 我的名片 → 四类 → 团队 → 六榜 → 活动 → 新闻。',
  's-news':'新闻按三态排：已发生做回顾、进行中自动同步活动、未发生做招生预告。',
  's-news-detail':'回顾页自动带出关联活动与相关学员，活动结项时一键生成。',
  's-events':'活动四种视图：日历认日子、列表认信息，四类活动各自计分。',
@@ -1720,8 +1721,8 @@ const DESC={
  's-doc-detail':'资料详情给预览、来源、下载量；公开与仅学员一眼可辨。',
  's-board':'贡献榜三榜并列：总榜跨期累计、本期榜跟期次走、单项榜看长板。',
  's-points':'我的积分讲清六类来源，系统自动、人工只能核定，改动留痕。',
- 's-card':'名片的核心是供需：我需要什么、我能给什么，荣誉墙自动生成。',
- 's-card-other':'别人看到的名片默认脱敏，手机号要申请对接后由本人授权。',
+ 's-card':'名片讲公益：累计时长 + 分项履历 + 荣誉墙，都是签到和获奖自动生成的。',
+ 's-card-other':'别人看到的名片默认脱敏：公益履历公开，手机号要认证学员才可见。',
  's-me':'我的：积分、参与、我发起的，加上审批与资料入口。',
  's-search':'搜索把人、活动、资料放在一个入口，找人优先。',
  's-msg':'消息只发四类：审批、提醒、积分、审核结果。',
@@ -1767,6 +1768,14 @@ function toast(msg){
   const t=$('#toast');t.textContent=msg;t.classList.add('show');
   clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1900);
 }
+let pendingAuth=null;
+function gate(what){
+  pendingAuth=what;
+  const sub=$('#auth-sub');
+  if(sub) sub.textContent=(what||'这个页面')+' 仅认证学员可见 · 手机号 + 期次，30 秒完成';
+  openSheet('sheet-auth');
+}
+function doAuth(){ closeSheets(); toast('认证已提交，审核通过后可见'); }
 function openSheet(id){$('#mask').classList.add('show');$('#'+id).classList.add('show')}
 function closeSheets(){$('#mask').classList.remove('show');$$('.sheet').forEach(s=>s.classList.remove('show'))}
 
