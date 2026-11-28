@@ -272,15 +272,18 @@ h1,h2,h3,p{margin:0}
 
       <div class="sect"><h2>团队风采</h2><button class="more" onclick="go('s-team')">查看全部 ›</button></div>
       <div class="team-tabs">
-        <button class="on" onclick="chipPick(this)">理事会</button>
-        <button onclick="chipPick(this)">秘书处</button>
-        <button onclick="chipPick(this)">导师团</button>
+        <button class="on" onclick="teamTab(this,'board')">理事会</button>
+        <button onclick="teamTab(this,'mentor')">导师团</button>
       </div>
-      <div class="team-scroll">
-        <div class="tcard" onclick="go('s-member')"><div class="timg g1"><span>孙</span></div><div class="tinfo"><b>孙总</b><i>总教练</i></div></div>
-        <div class="tcard" onclick="go('s-member')"><div class="timg g2"><span>周</span></div><div class="tinfo"><b>周予安</b><i>课程板块</i></div></div>
-        <div class="tcard" onclick="go('s-member')"><div class="timg g3"><span>陈</span></div><div class="tinfo"><b>陈嘉禾</b><i>活动板块</i></div></div>
-        <div class="tcard" onclick="go('s-member')"><div class="timg g4"><span>林</span></div><div class="tinfo"><b>林知远</b><i>深圳大使</i></div></div>
+      <div class="team-scroll" id="home-team">
+        <div class="tcard" data-team="board" onclick="go('s-member')"><div class="timg g1"><span>孙</span></div><div class="tinfo"><b>孙总</b><i>总教练</i></div></div>
+        <div class="tcard" data-team="board" onclick="go('s-member')"><div class="timg g2"><span>周</span></div><div class="tinfo"><b>周予安</b><i>课程板块</i></div></div>
+        <div class="tcard" data-team="board" onclick="go('s-member')"><div class="timg g3"><span>陈</span></div><div class="tinfo"><b>陈嘉禾</b><i>活动板块</i></div></div>
+        <div class="tcard" data-team="board" onclick="go('s-member')"><div class="timg g4"><span>林</span></div><div class="tinfo"><b>林知远</b><i>深圳大使</i></div></div>
+        <div class="tcard" data-team="mentor" style="display:none" onclick="go('s-member')"><div class="timg g2"><span>王</span></div><div class="tinfo"><b>王敏</b><i>品牌营销导师</i></div></div>
+        <div class="tcard" data-team="mentor" style="display:none" onclick="go('s-member')"><div class="timg g3"><span>李</span></div><div class="tinfo"><b>李振</b><i>供应链导师</i></div></div>
+        <div class="tcard" data-team="mentor" style="display:none" onclick="go('s-member')"><div class="timg g1"><span>陈</span></div><div class="tinfo"><b>陈曦</b><i>法务融资导师</i></div></div>
+        <div class="tcard" data-team="mentor" style="display:none" onclick="go('s-member')"><div class="timg g4"><span>张</span></div><div class="tinfo"><b>张涛</b><i>组织人力导师</i></div></div>
       </div>
 
       <div class="sect"><h2>贡献榜</h2><button class="more" onclick="go('s-board')">查看全部 ›</button></div>
@@ -762,9 +765,8 @@ h1,h2,h3,p{margin:0}
       </div>
       <div class="pad-plain" style="padding-top:2px">
         <div class="chips wrap">
-          <button class="chip on" onclick="chipPick(this)">理事会</button>
-          <button class="chip" onclick="chipPick(this)">秘书处</button>
-          <button class="chip" onclick="chipPick(this)">导师团</button>
+          <button class="chip on" onclick="teamTab(this,'board')">理事会</button>
+          <button class="chip" onclick="teamTab(this,'mentor')">导师团</button>
         </div>
 
         <div class="card" style="padding:16px;margin-top:14px">
@@ -791,35 +793,63 @@ h1,h2,h3,p{margin:0}
         </div>
 
         <div class="sec">
-          <div class="sec-head"><h2 class="h-m">理事会 · <span data-term>第 21 期</span></h2><span class="small">点击看详情</span></div>
+          <div class="sec-head"><h2 class="h-m"><span id="team-group-name">理事会</span> · <span data-term>第 21 期</span></h2><span class="small">点击看详情</span></div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-            <div class="card" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
+            <div class="card" data-team="board" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
               <div style="height:96px;background:linear-gradient(135deg,#F5C69B,#C05F16);position:relative">
-                <div style="position:absolute;right:8px;top:8px" class="pill" >总教练</div>
+                <div style="position:absolute;right:8px;top:8px" class="pill">总教练</div>
                 <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">孙</div>
               </div>
               <div style="padding:10px"><div class="h-s">孙总</div><div class="small">总教练 · 定方向</div></div>
             </div>
-            <div class="card" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
-              <div style="height:96px;background:linear-gradient(135deg,#F6C79F,#AA5C22);position:relative">
+            <div class="card" data-team="board" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F7C69A,#AA5C22);position:relative">
                 <div style="position:absolute;right:8px;top:8px" class="pill">课程</div>
                 <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">周</div>
               </div>
               <div style="padding:10px"><div class="h-s">周予安</div><div class="small">课程板块负责人</div></div>
             </div>
-            <div class="card" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
-              <div style="height:96px;background:linear-gradient(135deg,#F8DCC3,#7E3F14);position:relative">
+            <div class="card" data-team="board" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F8DCC3,#8F4A1A);position:relative">
                 <div style="position:absolute;right:8px;top:8px" class="pill">活动</div>
                 <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">陈</div>
               </div>
               <div style="padding:10px"><div class="h-s">陈嘉禾</div><div class="small">活动板块负责人</div></div>
             </div>
-            <div class="card" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
-              <div style="height:96px;background:linear-gradient(135deg,#F5C69B,#8F4A1A);position:relative">
+            <div class="card" data-team="board" style="overflow:hidden;cursor:pointer" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#EFD3B6,#6B3410);position:relative">
                 <div style="position:absolute;right:8px;top:8px" class="pill">深圳</div>
                 <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">林</div>
               </div>
               <div style="padding:10px"><div class="h-s">林知远</div><div class="small">深圳城市大使</div></div>
+            </div>
+            <div class="card" data-team="mentor" style="overflow:hidden;cursor:pointer;display:none" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F7C69A,#C4652A);position:relative">
+                <div style="position:absolute;right:8px;top:8px" class="pill">品牌</div>
+                <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">王</div>
+              </div>
+              <div style="padding:10px"><div class="h-s">王敏</div><div class="small">品牌营销导师 · 带 42 人</div></div>
+            </div>
+            <div class="card" data-team="mentor" style="overflow:hidden;cursor:pointer;display:none" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F5CDA9,#A93305);position:relative">
+                <div style="position:absolute;right:8px;top:8px" class="pill">供应链</div>
+                <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">李</div>
+              </div>
+              <div style="padding:10px"><div class="h-s">李振</div><div class="small">供应链导师 · 带 38 人</div></div>
+            </div>
+            <div class="card" data-team="mentor" style="overflow:hidden;cursor:pointer;display:none" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F0A055,#8F4A1A);position:relative">
+                <div style="position:absolute;right:8px;top:8px" class="pill">法务融资</div>
+                <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">陈</div>
+              </div>
+              <div style="padding:10px"><div class="h-s">陈曦</div><div class="small">法务与融资导师 · 带 26 人</div></div>
+            </div>
+            <div class="card" data-team="mentor" style="overflow:hidden;cursor:pointer;display:none" onclick="go('s-member')">
+              <div style="height:96px;background:linear-gradient(135deg,#F5C69B,#6B3410);position:relative">
+                <div style="position:absolute;right:8px;top:8px" class="pill">组织人力</div>
+                <div style="position:absolute;left:10px;bottom:8px;color:#fff;font-size:19px;font-weight:700">张</div>
+              </div>
+              <div style="padding:10px"><div class="h-s">张涛</div><div class="small">组织与人力导师 · 带 31 人</div></div>
             </div>
           </div>
         </div>
@@ -1838,7 +1868,7 @@ h1,h2,h3,p{margin:0}
 .wcard{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer}
 .wart{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#FFE0C4,#F5C69B);display:grid;place-items:center;font-size:13px;font-weight:700;color:#8A4A16;flex:0 0 auto}
 .wart.alt{background:linear-gradient(135deg,#E9E1DA,#C9B6A4);color:#4A362A}
-.sect{display:flex;align-items:center;justify-content:space-between;padding:20px 60px 10px 16px}
+.sect{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 10px 16px}
 .sect h2{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:7px}
 .sect h2::before{content:"";width:3px;height:13px;border-radius:2px;background:linear-gradient(180deg,#EC8420,#8F4A1A)}
 .sect h2 .thin{font-weight:500;color:var(--muted);font-size:12px}
@@ -1990,6 +2020,16 @@ function pickOne(el){$$('.chip',el.parentElement).forEach(c=>c.classList.remove(
 function chipPick(el){
   $$('.chip',el.parentElement).forEach(c=>c.classList.remove('on'));
   el.classList.add('on');
+}
+function teamTab(el, grp){
+  const bar = el.parentElement;
+  [...bar.children].forEach(b=>b.classList.remove('on'));
+  el.classList.add('on');
+  const name = $('#team-group-name'); if(name) name.textContent = (grp==='mentor'?'导师团':'理事会');
+  $$('.tcard, .card[data-team]').forEach(c=>{
+    if(!c.dataset.team) return;
+    c.style.display = (c.dataset.team===grp) ? '' : 'none';
+  });
 }
 function newsTab(el){
   pickOne(el);
