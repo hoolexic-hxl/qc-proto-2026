@@ -241,13 +241,6 @@ h1,h2,h3,p{margin:0}
         <div class="bn-dots"><i class="on"></i><i></i><i></i></div>
       </div>
 
-      <div class="stats4">
-        <div><b class="num">1,000+</b><span>累计学员</span></div>
-        <div><b class="num">21</b><span>已开期数</span></div>
-        <div><b class="num">3</b><span>覆盖城市</span></div>
-        <div><b class="num">300+</b><span>导师团</span></div>
-      </div>
-
       <div class="hotline">
         <span class="hot">热话</span>
         <span class="hot-tx">第 22 期招生启动，首批导师名单已确认</span>
@@ -275,27 +268,6 @@ h1,h2,h3,p{margin:0}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3.8" y="5.5" width="16.4" height="14.5" rx="2"/><path d="M3.8 10h16.4M8 3.6v3M16 3.6v3"/></svg>
           </span><span>活动日历</span>
         </button>
-      </div>
-
-      <div class="wide2" style="grid-template-columns:1fr">
-        <div class="wcard" onclick="gate('我的名片','s-card')">
-          <div>
-            <div class="h-s">我的名片</div>
-            <div class="small" style="margin-top:4px">公益 12 小时 · 荣誉 3 项</div>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px">
-            <div class="wart"><span>黄</span></div>
-            <span style="color:#C9B6A4;font-size:15px">›</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="sect"><h2>今日 <span class="thin">11 月 28 日</span></h2><button class="more" onclick="go('s-events')">全部 6 场 ›</button></div>
-      <div class="tiles4">
-        <button class="tile" onclick="go('s-events')"><b>课程</b><i class="num">2</i></button>
-        <button class="tile" onclick="go('s-events')"><b>活动</b><i class="num">2</i></button>
-        <button class="tile" onclick="go('s-events')"><b>会议</b><i class="num">1</i></button>
-        <button class="tile" onclick="go('s-events')"><b>公益</b><i class="num">1</i></button>
       </div>
 
       <div class="sect"><h2>团队风采</h2><button class="more" onclick="go('s-team')">查看全部 ›</button></div>
@@ -352,10 +324,6 @@ h1,h2,h3,p{margin:0}
         <div class="ni" onclick="go('s-news-detail')"><span class="pill warn"><span class="dot"></span>进行中</span><div><div class="h-s">产品验证工作坊正在进行</div><div class="small">活动纪实 · 82 人签到</div></div></div>
         <div class="ni" onclick="go('s-news-detail')"><span class="pill">预告</span><div><div class="h-s">第 22 期成长营 12/20 开营</div><div class="small">课程动态 · 可预约</div></div></div>
       </div>
-      <button class="kefu" onclick="openSheet('sheet-kf')">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M5 12a7 7 0 0114 0v4.5a2.5 2.5 0 01-2.5 2.5H14"/><rect x="3" y="11.5" width="3.4" height="5.6" rx="1.4"/><rect x="17.6" y="11.5" width="3.4" height="5.6" rx="1.4"/></svg>
-        <span>客服</span>
-      </button>
       <div style="height:84px"></div>
     </section>
 
@@ -1668,6 +1636,11 @@ h1,h2,h3,p{margin:0}
     <div class="toast" id="toast"></div>
 
     <!-- ============ tabbar ============ -->
+<button class="kefu" id="kefu" onclick="openSheet('sheet-kf')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M5 12a7 7 0 0114 0v4.5a2.5 2.5 0 01-2.5 2.5H14"/><rect x="3" y="11.5" width="3.4" height="5.6" rx="1.4"/><rect x="17.6" y="11.5" width="3.4" height="5.6" rx="1.4"/></svg>
+        <span>客服</span>
+      </button>
+
     <nav class="tabbar" id="tabbar">
       <button data-t="home" onclick="go('s-home')">
         <svg viewBox="0 0 24 24"><path d="M3.5 10.5L12 4l8.5 6.5V19a1.5 1.5 0 01-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 013.5 19z"/></svg>
@@ -1779,7 +1752,7 @@ h1,h2,h3,p{margin:0}
 .aw2 b{font-size:11.5px;font-weight:600}
 .aw2 i{font-style:normal;font-size:10px;color:var(--muted)}
 .aw2.wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
-.kefu{position:absolute;right:12px;bottom:72px;z-index:45;display:flex;flex-direction:column;align-items:center;gap:1px;width:46px;height:46px;border-radius:50%;border:0;background:linear-gradient(140deg,#EC8420,#B23400);color:#fff;font-family:inherit;font-size:9px;box-shadow:0 10px 22px -12px rgba(180,60,0,.95);cursor:pointer;padding-top:8px}
+.kefu{position:absolute;right:12px;bottom:76px;z-index:45;display:flex;flex-direction:column;align-items:center;gap:1px;width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(140deg,#EC8420,#B23400);color:#fff;font-family:inherit;font-size:9px;box-shadow:0 10px 22px -12px rgba(180,60,0,.95);cursor:pointer;padding-top:8px}
 .kefu svg{width:18px;height:18px}
 .cfilters{display:flex;gap:6px;overflow-x:auto;padding:8px 0 10px;scrollbar-width:none}
 .cfilters::-webkit-scrollbar{display:none}
@@ -1929,7 +1902,7 @@ const GROUPS=[
 const ORDER=GROUPS.flatMap(g=>g.items.map(i=>i[0]));
 const LABELS=Object.fromEntries(GROUPS.flatMap(g=>g.items));
 const DESC={
- 's-home':'21 期 · 1,000+ 学员 · 三城 · 导师 300+。品牌条 → 实拍轮播 → 数据条 → 热话 → 四宫格 → 我的名片 → 四类 → 团队 → 六榜 → 活动 → 新闻。',
+ 's-home':'简洁版：品牌条 → 实拍轮播 → 热话 → 四宫格 → 团队 → 六榜 → 活动 → 新闻；客服浮窗常驻右下角。',
  's-news':'新闻按三态排：已发生做回顾、进行中自动同步活动、未发生做招生预告。',
  's-news-detail':'回顾页自动带出关联活动与相关学员，活动结项时一键生成。',
  's-events':'活动四种视图：日历认日子、列表认信息，四类活动各自计分。',
@@ -1976,6 +1949,7 @@ function go(id,noPush){
   next.classList.add('active');
   next.scrollTop=0;
   $('#tabbar').style.display = next.dataset.chrome==='tab' ? 'flex':'none';
+  const kf=$('#kefu'); if(kf) kf.style.display = (id==='s-home')?'flex':'none';
   const tab=next.dataset.tab;
   $('.statusbar').classList.toggle('light', id==='s-card'||id==='s-card-other');
   $$('#tabbar button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
